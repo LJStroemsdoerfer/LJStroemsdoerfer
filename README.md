@@ -4,7 +4,7 @@
 
 
 <p> 
-    I am the Head of Data & Development @Mercedes-Benz. My team and I are building and running ML powered data applications.<br>
+    I am the Head of Data & Analytics @Bundesliga. My team and I are building and running AI powered data applications.<br>
     <br>
     I use my private profile to play around with new tech, create some funny little programms or work on small Python libraries.
 </p>
